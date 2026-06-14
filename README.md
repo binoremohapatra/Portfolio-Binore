@@ -1,12 +1,38 @@
-# React + Vite
+# 🌟 Portfolio Binore — Developer Portfolio (v1)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Clean React developer portfolio with dark/light theme toggle, star background animation, project showcase, skills grid, and contact section.
 
-Currently, two official plugins are available:
+[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite)](https://vite.dev)
+[![Tailwind](https://img.shields.io/badge/Tailwind-CSS-38BDF8?logo=tailwindcss)](https://tailwindcss.com)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Hero Section** — Introduction with animated star background
+- **About Section** — Bio and background
+- **Projects Section** — Card-based project showcase
+- **Skills Section** — Technology grid
+- **Contact Section** — Contact form / links
+- **Theme Toggle** — Dark / Light mode
+- **Toast Notifications** — User feedback
+
+## 🛠️ Tech Stack
+
+React 18, Vite, Tailwind CSS, custom star background animation
+
+## 🚀 Run Locally
+
+```bash
+git clone https://github.com/binoremohapatra/Portfolio-Binore.git
+cd Portfolio-Binore
+npm install
+npm run dev
+```
+
+> **Note:** See [binore-portfolio](https://github.com/binoremohapatra/binore-portfolio) for the upgraded Cyberpunk 2077-themed version.
+
+---
+
+**Built by [Binore Mohapatra](https://github.com/binoremohapatra)**
